@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atikur Rahman Asib — Software & Systems Engineer</title>
+  <meta name="description" content="Portfolio of Atikur Rahman Asib, CSE student at KUET. Graphics, hardware, networking, and full-stack web." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <!-- Living background -->
+  <div class="aurora" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <a href="#top" class="nav__mark">AR<span>.asib</span></a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav__cta">Get in touch</a>
+    <button class="nav__burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <h1 class="hero__name">Atikur Rahman<br />Asib</h1>
+      <p class="hero__line">
+        I build across the stack <em>and</em> below it — from
+        <strong>GLSL shaders</strong> and <strong>FPGA logic</strong> to
+        <strong>mesh networks</strong> and <strong>full-stack web apps</strong>.
+      </p>
+      <div class="hero__domains">
+        <span class="chip" data-cat="gfx">Graphics</span>
+        <span class="chip" data-cat="hw">Hardware</span>
+        <span class="chip" data-cat="net">Networking</span>
+        <span class="chip" data-cat="web">Web</span>
+      </div>
+      <div class="hero__actions">
+        <a href="#work" class="btn btn--solid">View work</a>
+        <a href="https://github.com/Asib-104" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
+        <a href="https://codeforces.com/profile/Tnajiro__kamado" target="_blank" rel="noopener" class="btn btn--ghost">Codeforces ↗</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <div class="stat__num" data-count="5">0</div>
+          <div class="stat__label">shipped projects</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" data-count="4">0</div>
+          <div class="stat__label">engineering domains</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" data-count="6" data-suffix="+">0</div>
+          <div class="stat__label">languages used</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num" data-count="2026">0</div>
+          <div class="stat__label">graduating, KUET</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / SKILLS -->
+    <section id="about" class="block">
+      <div class="about">
+        <figure class="about__portrait">
+          <img src="/assets/asib.jpg" alt="Portrait of Atikur Rahman Asib"
+               onerror="this.classList.add('missing')" />
+          <figcaption>Atikur Rahman Asib</figcaption>
+        </figure>
+        <p class="about__bio">
+          I'm a <strong>software developer</strong> who loves turning ideas into
+          clean, working products. I work comfortably across the
+          <strong>full stack</strong>, building fast and dependable web
+          applications with modern tools and frameworks. I care deeply about
+          writing readable, maintainable code and getting the small details right.
+          I learn quickly, enjoy a good challenge, and I'm always looking for the
+          next thing to build and improve.
+        </p>
+        <div class="skills">
+          <div class="skills__col">
+            <h3>Languages</h3>
+            <p>JavaScript · PHP · C++ · VHDL/Verilog · Python</p>
+            <h3>Frontend &amp; Graphics</h3>
+            <p>HTML · CSS · Bootstrap · OpenGL · GLSL</p>
+          </div>
+          <div class="skills__col">
+            <h3>Backend &amp; Frameworks</h3>
+            <p>Node.js · Express.js · Laravel</p>
+            <h3>Databases</h3>
+            <p>MongoDB · MySQL</p>
+          </div>
+          <div class="skills__col">
+            <h3>Tools</h3>
+            <p>Git · GitHub · VS Code · Postman</p>
+            <h3>Hardware &amp; Simulation</h3>
+            <p>OMNeT++ · Xilinx Vivado · FPGA</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="block">
+      <div class="block__head">
+        <h2>Projects</h2>
+      </div>
+
+      <ul class="projects">
+        <li class="proj" data-cat="gfx">
+          <div class="proj__meta">
+            <span class="proj__id">PRJ-01</span>
+            <span class="proj__cat">Graphics</span>
+          </div>
+          <div class="proj__body">
+            <h3>3D Auditorium</h3>
+            <p>An interactive auditorium scene rendered in modern OpenGL with GLSL shaders — lighting, materials, and free camera navigation through the hall.</p>
+            <div class="proj__tags">
+              <span>C++</span><span>Modern OpenGL</span><span>GLSL</span>
+            </div>
+          </div>
+          <a class="proj__link" href="https://github.com/Asib-104/GFX_project" target="_blank" rel="noopener" aria-label="Open 3D Auditorium on GitHub">↗</a>
+        </li>
+
+        <li class="proj" data-cat="hw">
+          <div class="proj__meta">
+            <span class="proj__id">PRJ-02</span>
+            <span class="proj__cat">Hardware</span>
+          </div>
+          <div class="proj__body">
+            <h3>AES Encryption on FPGA</h3>
+            <p>A hardware implementation of the AES cipher written in VHDL/Verilog, synthesized and simulated in Xilinx Vivado for FPGA deployment.</p>
+            <div class="proj__tags">
+              <span>VHDL/Verilog</span><span>Xilinx Vivado</span><span>FPGA</span>
+            </div>
+          </div>
+          <a class="proj__link" href="https://github.com/Asib-104/AES-DSD-PROJECT" target="_blank" rel="noopener" aria-label="Open AES FPGA project on GitHub">↗</a>
+        </li>
+
+        <li class="proj" data-cat="net">
+          <div class="proj__meta">
+            <span class="proj__id">PRJ-03</span>
+            <span class="proj__cat">Networking</span>
+          </div>
+          <div class="proj__body">
+            <h3>Mesh Chat &amp; Emergency Alert</h3>
+            <p>A wireless mesh communication model in OMNeT++ that relays chat messages and broadcasts priority emergency alerts across nodes.</p>
+            <div class="proj__tags">
+              <span>C++</span><span>OMNeT++</span><span>Mesh routing</span>
+            </div>
+          </div>
+          <a class="proj__link" href="https://github.com/Asib-104/Omnet_project" target="_blank" rel="noopener" aria-label="Open OMNeT++ project on GitHub">↗</a>
+        </li>
+
+        <li class="proj" data-cat="web">
+          <div class="proj__meta">
+            <span class="proj__id">PRJ-04</span>
+            <span class="proj__cat">Web</span>
+          </div>
+          <div class="proj__body">
+            <h3>Own Shop</h3>
+            <p>A full e-commerce platform built on the MERN stack — product catalog, cart, and order flow backed by a MongoDB/Express API.</p>
+            <div class="proj__tags">
+              <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+            </div>
+          </div>
+          <a class="proj__link" href="https://github.com/Asib-104/ownshop" target="_blank" rel="noopener" aria-label="Open Own Shop on GitHub">↗</a>
+        </li>
+
+        <li class="proj" data-cat="web">
+          <div class="proj__meta">
+            <span class="proj__id">PRJ-05</span>
+            <span class="proj__cat">Web</span>
+          </div>
+          <div class="proj__body">
+            <h3>Asib Pharma</h3>
+            <p>A pharmacy e-commerce site built with Laravel and MySQL, covering catalog management, ordering, and a structured admin workflow.</p>
+            <div class="proj__tags">
+              <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Bootstrap</span>
+            </div>
+          </div>
+          <a class="proj__link" href="https://github.com/Asib-104/Asib-pharma" target="_blank" rel="noopener" aria-label="Open Asib Pharma on GitHub">↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="block">
+      <div class="block__head">
+        <h2>Education</h2>
+      </div>
+      <ol class="timeline">
+        <li class="tl">
+          <span class="tl__year">2022 — 2026</span>
+          <div class="tl__body">
+            <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+            <p><a href="https://kuet.ac.bd" target="_blank" rel="noopener">Khulna University of Engineering &amp; Technology (KUET)</a></p>
+            <span class="tl__note">Mar 2022 – Jul 2026 (expected)</span>
+          </div>
+        </li>
+        <li class="tl">
+          <span class="tl__year">2018 — 2020</span>
+          <div class="tl__body">
+            <h3>Higher Secondary Certificate — Science</h3>
+            <p><a href="https://www.jcpscsylhet.edu.bd" target="_blank" rel="noopener">Jalalabad Cantonment Public School &amp; College</a></p>
+          </div>
+        </li>
+        <li class="tl">
+          <span class="tl__year">2016 — 2018</span>
+          <div class="tl__body">
+            <h3>Secondary School Certificate — Science</h3>
+            <p><a href="https://www.jcpscsylhet.edu.bd" target="_blank" rel="noopener">Jalalabad Cantonment Public School &amp; College</a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="block">
+      <div class="block__head">
+        <span class="label">04 / Contact</span>
+        <h2>Let's build something.</h2>
+      </div>
+      <div class="contact">
+        <div class="contact__details">
+          <a class="detail" href="mailto:atikurasib2020@gmail.com">
+            <span class="detail__k">Email</span>
+            <span class="detail__v">atikurasib2020@gmail.com</span>
+          </a>
+          <a class="detail" href="tel:+8801894551098">
+            <span class="detail__k">Phone</span>
+            <span class="detail__v">+880 1894 551098</span>
+          </a>
+          <a class="detail" href="https://github.com/Asib-104" target="_blank" rel="noopener">
+            <span class="detail__k">GitHub</span>
+            <span class="detail__v">Asib-104 ↗</span>
+          </a>
+          <a class="detail" href="https://codeforces.com/profile/Tnajiro__kamado" target="_blank" rel="noopener">
+            <span class="detail__k">Codeforces</span>
+            <span class="detail__v">Tnajiro__kamado ↗</span>
+          </a>
+        </div>
+
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--solid" id="submitBtn">Send message</button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Atikur Rahman Asib</span>
+    <span class="footer__build">built with html · css · node.js</span>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

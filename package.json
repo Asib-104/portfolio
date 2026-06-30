@@ -1,0 +1,17 @@
+{
+  "name": "asib-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website of Atikur Rahman Asib",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["portfolio", "express", "nodejs"],
+  "author": "Atikur Rahman Asib",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
