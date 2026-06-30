@@ -113,7 +113,10 @@ const navIo = new IntersectionObserver((entries) => {
 }, { rootMargin: "-45% 0px -50% 0px" });
 sections.forEach((s) => navIo.observe(s));
 
-// Contact form
+// Contact form — submits to Formspree (works on static hosting like GitHub Pages)
+// 1. Create a free form at https://formspree.io  2. Paste its endpoint below.
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xqevdvdv";
+
 const form = document.getElementById("contactForm");
 const statusEl = document.getElementById("formStatus");
 const submitBtn = document.getElementById("submitBtn");
@@ -139,24 +142,26 @@ form.addEventListener("submit", async (e) => {
   submitBtn.textContent = "Sending…";
 
   try {
-    const res = await fetch("/api/contact", {
+    const res = await fetch(FORMSPREE_ENDPOINT, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(payload),
     });
-    const data = await res.json();
 
-    if (data.ok) {
+    if (res.ok) {
       statusEl.classList.add("ok");
-      statusEl.textContent = data.message;
+      statusEl.textContent = "Thanks — your message has been sent.";
       form.reset();
     } else {
+      const data = await res.json().catch(() => ({}));
       statusEl.classList.add("err");
-      statusEl.textContent = data.error || "Couldn't send. Try again.";
+      statusEl.textContent =
+        (data.errors && data.errors[0] && data.errors[0].message) ||
+        "Couldn't send. Please try again.";
     }
   } catch {
     statusEl.classList.add("err");
-    statusEl.textContent = "Network error — is the server running?";
+    statusEl.textContent = "Network error — please try again.";
   } finally {
     submitBtn.disabled = false;
     submitBtn.textContent = "Send message";
