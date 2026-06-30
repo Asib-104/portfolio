@@ -1,7 +1,8 @@
 // main.js — small interactions: mobile nav, scroll reveals, contact form.
 
-// Year in footer
-document.getElementById("year").textContent = new Date().getFullYear();
+// Year in footer (footer removed — guard in case it's absent)
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 // Mobile nav toggle
 const nav = document.querySelector(".nav");
